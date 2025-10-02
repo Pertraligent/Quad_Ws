@@ -1,0 +1,12 @@
+{
+  "package_name": "shape_info",
+  "output_dir": "/home/pi/quad_ws/build/shape_info/rosidl_generator_type_description/shape_info",
+  "idl_tuples": [
+    "/home/pi/quad_ws/build/shape_info/rosidl_adapter/shape_info:msg/ShapeInfo.idl",
+    "/home/pi/quad_ws/build/shape_info/rosidl_adapter/shape_info:msg/GimbalAttitude.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

@@ -1,0 +1,3 @@
+gmake[2]: *** [CMakeFiles/ament_cmake_python_copy_quang_pkg.dir/build.make:70: CMakeFiles/ament_cmake_python_copy_quang_pkg] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:166: CMakeFiles/ament_cmake_python_copy_quang_pkg.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

@@ -1,0 +1,9 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/landing.dir/src/landing.cpp.o[0m
+[ 50%] Built target ament_cmake_python_copy_quang_pkg
+running egg_info
+writing quang_pkg.egg-info/PKG-INFO
+writing dependency_links to quang_pkg.egg-info/dependency_links.txt
+writing top-level names to quang_pkg.egg-info/top_level.txt
+reading manifest file 'quang_pkg.egg-info/SOURCES.txt'
+writing manifest file 'quang_pkg.egg-info/SOURCES.txt'
+[ 50%] Built target ament_cmake_python_build_quang_pkg_egg

@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-aba71dad46ba65bad627.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "shape_info__py",
+					"jsonFile" : "directory-shape_info__py-323cbd471d041e47065e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/pi/quad_ws/build/shape_info/shape_info__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "shape_info",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_shape_info_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_shape_info_egg-43d6f5e2556fcff24fc0.json",
+					"name" : "ament_cmake_python_build_shape_info_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_shape_info::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_shape_info-08c44d74102d54f9d04d.json",
+					"name" : "ament_cmake_python_copy_shape_info",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info-987c29dbab0e91fd8c1a.json",
+					"name" : "shape_info",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__cpp-93786ea6d89e19aa8e8f.json",
+					"name" : "shape_info__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "shape_info__py::@1ea0832e823ecaa2daac",
+					"jsonFile" : "target-shape_info__py-00e3f7618dedb5c46024.json",
+					"name" : "shape_info__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_generator_c-2aedfa0802189f220102.json",
+					"name" : "shape_info__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_generator_py-286567147142c70d3ffd.json",
+					"name" : "shape_info__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_generator_type_description-7271c135356a5883dd6e.json",
+					"name" : "shape_info__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_typesupport_c-048accba4aec77f8d659.json",
+					"name" : "shape_info__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_typesupport_cpp-71f258f2f01156acc2d7.json",
+					"name" : "shape_info__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_typesupport_fastrtps_c-f6cf8a8c9cdc18de9679.json",
+					"name" : "shape_info__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_typesupport_fastrtps_cpp-9c7c7a71c442bb15a0f9.json",
+					"name" : "shape_info__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_typesupport_introspection_c-ed2e66a4111fc756ee4e.json",
+					"name" : "shape_info__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info__rosidl_typesupport_introspection_cpp-84a7dc207fd12c99bbab.json",
+					"name" : "shape_info__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info_s__rosidl_typesupport_c-77c21dcb305ec817a4c7.json",
+					"name" : "shape_info_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info_s__rosidl_typesupport_fastrtps_c-f71a7814b33cf6b3d9f7.json",
+					"name" : "shape_info_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info_s__rosidl_typesupport_introspection_c-261e036c39e2b96c4be6.json",
+					"name" : "shape_info_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_info_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_info_uninstall-792ac06ff00340b4c5f9.json",
+					"name" : "shape_info_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-0fd641d279f0b081a0fe.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/pi/quad_ws/build/shape_info",
+		"source" : "/home/pi/quad_ws/src/shape_info"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

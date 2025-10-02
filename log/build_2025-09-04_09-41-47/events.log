@@ -1,0 +1,263 @@
+[0.000000] (-) TimerEvent: {}
+[0.000397] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000707] (-) JobUnselected: {'identifier': 'shape_info'}
+[0.000736] (-) JobUnselected: {'identifier': 'test_serial'}
+[0.000760] (quang_pkg) JobQueued: {'identifier': 'quang_pkg', 'dependencies': OrderedDict({'px4_msgs': '/home/pi/quad_ws/install/px4_msgs', 'shape_info': '/home/pi/quad_ws/install/shape_info'})}
+[0.000921] (quang_pkg) JobStarted: {'identifier': 'quang_pkg'}
+[0.089345] (quang_pkg) JobProgress: {'identifier': 'quang_pkg', 'progress': 'cmake'}
+[0.094422] (quang_pkg) JobProgress: {'identifier': 'quang_pkg', 'progress': 'build'}
+[0.095672] (quang_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pi/quad_ws/build/quang_pkg', '--', '-j4', '-l4'], 'cwd': '/home/pi/quad_ws/build/quang_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '10.71.0.137 60436 22', 'LC_TIME': 'vi_VN', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/pi/.vscode-server/cli/servers/Stable-7c6fdfb0b8f2f675eb0b47f3d95eeca78962565b/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/pi/quad_ws/install/shape_info/lib:/home/pi/quad_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/pi/.vscode-server/cli/servers/Stable-7c6fdfb0b8f2f675eb0b47f3d95eeca78962565b/server/bin/helpers/browser.sh', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/.vscode-server', 'TERM_PROGRAM_VERSION': '1.99.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1002/vscode-ipc-557511c1-ef44-4e88-9914-6c9eabc5d948.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/pi/.vscode-server/cli/servers/Stable-7c6fdfb0b8f2f675eb0b47f3d95eeca78962565b/server/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'vi_VN', 'VSCODE_GIT_ASKPASS_NODE': '/home/pi/.vscode-server/cli/servers/Stable-7c6fdfb0b8f2f675eb0b47f3d95eeca78962565b/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/pi/quad_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '7', 'PATH': '/home/pi/.vscode-server/cli/servers/Stable-7c6fdfb0b8f2f675eb0b47f3d95eeca78962565b/server/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'vi_VN', 'XDG_RUNTIME_DIR': '/run/user/1002', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'vi_VN', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1002/vscode-git-a4acfaf82b.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/pi/quad_ws/install/test_serial:/home/pi/quad_ws/install/quang_pkg:/home/pi/quad_ws/install/shape_info:/home/pi/quad_ws/install/px4_msgs:/home/pi/quad_ws/install/keyboard_input_package:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'vi_VN', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'vi_VN', 'LC_IDENTIFICATION': 'vi_VN', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/pi/quad_ws/build/quang_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.71.0.137 60436 10.71.0.116 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/quad_ws/install/shape_info/lib/python3.12/site-packages:/home/pi/quad_ws/install/px4_msgs/lib/python3.12/site-packages:/usr/local/lib/aarch64-linux-gnu/python3.12/site-packages:/home/pi/quad_ws/install/test_serial/lib/python3.12/site-packages:/home/pi/quad_ws/install/quang_pkg/lib/python3.12/site-packages:/home/pi/quad_ws/install/keyboard_input_package/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/usr/local/lib/aarch64-linux-gnu/python3.12/site-packages', 'LC_NUMERIC': 'vi_VN', 'LC_PAPER': 'vi_VN', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/quad_ws/install/shape_info:/home/pi/quad_ws/install/px4_msgs:/home/pi/quad_ws/install/quang_pkg:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pi/quad_ws/install/test_serial:/home/pi/quad_ws/install/keyboard_input_package:/opt/ros/jazzy'}), 'shell': False}
+[0.100062] (-) TimerEvent: {}
+[0.200510] (-) TimerEvent: {}
+[0.300918] (-) TimerEvent: {}
+[0.343149] (quang_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/landing.dir/src/landing.cpp.o\x1b[0m\n'}
+[0.401037] (-) TimerEvent: {}
+[0.501415] (-) TimerEvent: {}
+[0.601800] (-) TimerEvent: {}
+[0.702183] (-) TimerEvent: {}
+[0.802603] (-) TimerEvent: {}
+[0.902995] (-) TimerEvent: {}
+[1.003372] (-) TimerEvent: {}
+[1.103729] (-) TimerEvent: {}
+[1.204097] (-) TimerEvent: {}
+[1.304479] (-) TimerEvent: {}
+[1.404855] (-) TimerEvent: {}
+[1.505209] (-) TimerEvent: {}
+[1.605585] (-) TimerEvent: {}
+[1.705960] (-) TimerEvent: {}
+[1.806334] (-) TimerEvent: {}
+[1.906693] (-) TimerEvent: {}
+[2.007068] (-) TimerEvent: {}
+[2.107491] (-) TimerEvent: {}
+[2.207862] (-) TimerEvent: {}
+[2.308235] (-) TimerEvent: {}
+[2.408592] (-) TimerEvent: {}
+[2.508947] (-) TimerEvent: {}
+[2.609325] (-) TimerEvent: {}
+[2.709673] (-) TimerEvent: {}
+[2.809996] (-) TimerEvent: {}
+[2.910343] (-) TimerEvent: {}
+[3.010721] (-) TimerEvent: {}
+[3.111084] (-) TimerEvent: {}
+[3.211449] (-) TimerEvent: {}
+[3.311786] (-) TimerEvent: {}
+[3.412194] (-) TimerEvent: {}
+[3.512619] (-) TimerEvent: {}
+[3.613006] (-) TimerEvent: {}
+[3.713400] (-) TimerEvent: {}
+[3.813759] (-) TimerEvent: {}
+[3.914144] (-) TimerEvent: {}
+[4.014546] (-) TimerEvent: {}
+[4.114952] (-) TimerEvent: {}
+[4.215359] (-) TimerEvent: {}
+[4.315723] (-) TimerEvent: {}
+[4.416099] (-) TimerEvent: {}
+[4.516488] (-) TimerEvent: {}
+[4.616828] (-) TimerEvent: {}
+[4.717193] (-) TimerEvent: {}
+[4.817564] (-) TimerEvent: {}
+[4.917932] (-) TimerEvent: {}
+[5.018299] (-) TimerEvent: {}
+[5.118670] (-) TimerEvent: {}
+[5.219080] (-) TimerEvent: {}
+[5.319451] (-) TimerEvent: {}
+[5.419806] (-) TimerEvent: {}
+[5.520157] (-) TimerEvent: {}
+[5.620497] (-) TimerEvent: {}
+[5.720835] (-) TimerEvent: {}
+[5.821199] (-) TimerEvent: {}
+[5.921593] (-) TimerEvent: {}
+[6.021945] (-) TimerEvent: {}
+[6.122293] (-) TimerEvent: {}
+[6.222624] (-) TimerEvent: {}
+[6.323012] (-) TimerEvent: {}
+[6.423392] (-) TimerEvent: {}
+[6.523766] (-) TimerEvent: {}
+[6.624134] (-) TimerEvent: {}
+[6.724524] (-) TimerEvent: {}
+[6.824885] (-) TimerEvent: {}
+[6.925217] (-) TimerEvent: {}
+[7.025577] (-) TimerEvent: {}
+[7.125936] (-) TimerEvent: {}
+[7.226299] (-) TimerEvent: {}
+[7.326641] (-) TimerEvent: {}
+[7.426982] (-) TimerEvent: {}
+[7.527328] (-) TimerEvent: {}
+[7.627726] (-) TimerEvent: {}
+[7.728062] (-) TimerEvent: {}
+[7.828407] (-) TimerEvent: {}
+[7.928731] (-) TimerEvent: {}
+[8.029070] (-) TimerEvent: {}
+[8.129439] (-) TimerEvent: {}
+[8.229860] (-) TimerEvent: {}
+[8.330265] (-) TimerEvent: {}
+[8.430604] (-) TimerEvent: {}
+[8.530944] (-) TimerEvent: {}
+[8.631339] (-) TimerEvent: {}
+[8.731745] (-) TimerEvent: {}
+[8.832094] (-) TimerEvent: {}
+[8.932455] (-) TimerEvent: {}
+[9.032875] (-) TimerEvent: {}
+[9.133274] (-) TimerEvent: {}
+[9.233602] (-) TimerEvent: {}
+[9.333928] (-) TimerEvent: {}
+[9.434267] (-) TimerEvent: {}
+[9.534625] (-) TimerEvent: {}
+[9.634980] (-) TimerEvent: {}
+[9.735327] (-) TimerEvent: {}
+[9.835687] (-) TimerEvent: {}
+[9.936033] (-) TimerEvent: {}
+[10.036448] (-) TimerEvent: {}
+[10.131548] (quang_pkg) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_copy_quang_pkg\n'}
+[10.136559] (-) TimerEvent: {}
+[10.236895] (-) TimerEvent: {}
+[10.337251] (-) TimerEvent: {}
+[10.437618] (-) TimerEvent: {}
+[10.495402] (quang_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[10.524370] (quang_pkg) StdoutLine: {'line': b'writing quang_pkg.egg-info/PKG-INFO\n'}
+[10.524835] (quang_pkg) StdoutLine: {'line': b'writing dependency_links to quang_pkg.egg-info/dependency_links.txt\n'}
+[10.531421] (quang_pkg) StdoutLine: {'line': b'writing top-level names to quang_pkg.egg-info/top_level.txt\n'}
+[10.537710] (-) TimerEvent: {}
+[10.620022] (quang_pkg) StdoutLine: {'line': b"reading manifest file 'quang_pkg.egg-info/SOURCES.txt'\n"}
+[10.621071] (quang_pkg) StdoutLine: {'line': b"writing manifest file 'quang_pkg.egg-info/SOURCES.txt'\n"}
+[10.637876] (-) TimerEvent: {}
+[10.697133] (quang_pkg) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_build_quang_pkg_egg\n'}
+[10.737972] (-) TimerEvent: {}
+[10.838321] (-) TimerEvent: {}
+[10.938663] (-) TimerEvent: {}
+[11.039041] (-) TimerEvent: {}
+[11.139431] (-) TimerEvent: {}
+[11.239819] (-) TimerEvent: {}
+[11.340160] (-) TimerEvent: {}
+[11.440514] (-) TimerEvent: {}
+[11.540852] (-) TimerEvent: {}
+[11.641195] (-) TimerEvent: {}
+[11.741559] (-) TimerEvent: {}
+[11.764117] (quang_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:80:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K,\x1b[m\x1b[K\xe2\x80\x99 or \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99\n'}
+[11.764475] (quang_pkg) StderrLine: {'line': b'   80 | \x1b[01;31m\x1b[Kfloat\x1b[m\x1b[K lamda_z = 2.0, k_z = 3.0;\n'}
+[11.764609] (quang_pkg) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[11.841676] (-) TimerEvent: {}
+[11.942061] (-) TimerEvent: {}
+[12.042501] (-) TimerEvent: {}
+[12.134353] (quang_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KOffboardControl::\x1b[01;32m\x1b[KOffboardControl\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.134652] (quang_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:178:76:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kfound \xe2\x80\x98\x1b[01m\x1b[K:\x1b[m\x1b[K\xe2\x80\x99 in nested-name-specifier, expected \xe2\x80\x98\x1b[01m\x1b[K::\x1b[m\x1b[K\xe2\x80\x99\n'}
+[12.134770] (quang_pkg) StderrLine: {'line': b'  178 |         battery_status_subcriber_ = this->create_subscription<px4_msgs::msg\x1b[01;31m\x1b[K:\x1b[m\x1b[KBatteryStatus>(\n'}
+[12.134866] (quang_pkg) StderrLine: {'line': b'      |                                                                            \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[12.134978] (quang_pkg) StderrLine: {'line': b'      |                                                                            \x1b[32m\x1b[K::\x1b[m\x1b[K\n'}
+[12.142585] (-) TimerEvent: {}
+[12.205408] (quang_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid OffboardControl::\x1b[01;32m\x1b[Ksmc_z\x1b[m\x1b[K(float)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.205707] (quang_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:300:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Klamda_z\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Klamda_z2\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[12.205837] (quang_pkg) StderrLine: {'line': b'  300 |         s_z = e_z_dot + \x1b[01;31m\x1b[Klamda_z\x1b[m\x1b[K * e_z;\n'}
+[12.205945] (quang_pkg) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[12.206045] (quang_pkg) StderrLine: {'line': b'      |                         \x1b[32m\x1b[Klamda_z2\x1b[m\x1b[K\n'}
+[12.220535] (quang_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:302:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kk_z\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ks_z\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[12.220797] (quang_pkg) StderrLine: {'line': b'  302 |         float u1 = (g - zd_2dot - lamda_z * e_z_dot - \x1b[01;31m\x1b[Kk_z\x1b[m\x1b[K * sat(s_z)) * m / (cos(roll) * cos(pitch));\n'}
+[12.220902] (quang_pkg) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[12.220994] (quang_pkg) StderrLine: {'line': b'      |                                                       \x1b[32m\x1b[Ks_z\x1b[m\x1b[K\n'}
+[12.242701] (-) TimerEvent: {}
+[12.343057] (-) TimerEvent: {}
+[12.443460] (-) TimerEvent: {}
+[12.543842] (-) TimerEvent: {}
+[12.644198] (-) TimerEvent: {}
+[12.744602] (-) TimerEvent: {}
+[12.844978] (-) TimerEvent: {}
+[12.945328] (-) TimerEvent: {}
+[13.045683] (-) TimerEvent: {}
+[13.146046] (-) TimerEvent: {}
+[13.246427] (-) TimerEvent: {}
+[13.346782] (-) TimerEvent: {}
+[13.447134] (-) TimerEvent: {}
+[13.547499] (-) TimerEvent: {}
+[13.647871] (-) TimerEvent: {}
+[13.748299] (-) TimerEvent: {}
+[13.848672] (-) TimerEvent: {}
+[13.949033] (-) TimerEvent: {}
+[14.049448] (-) TimerEvent: {}
+[14.149811] (-) TimerEvent: {}
+[14.250196] (-) TimerEvent: {}
+[14.350575] (-) TimerEvent: {}
+[14.450953] (-) TimerEvent: {}
+[14.551313] (-) TimerEvent: {}
+[14.651676] (-) TimerEvent: {}
+[14.752046] (-) TimerEvent: {}
+[14.852425] (-) TimerEvent: {}
+[14.952783] (-) TimerEvent: {}
+[15.053147] (-) TimerEvent: {}
+[15.153522] (-) TimerEvent: {}
+[15.253892] (-) TimerEvent: {}
+[15.354263] (-) TimerEvent: {}
+[15.454610] (-) TimerEvent: {}
+[15.554972] (-) TimerEvent: {}
+[15.655333] (-) TimerEvent: {}
+[15.755718] (-) TimerEvent: {}
+[15.856068] (-) TimerEvent: {}
+[15.956426] (-) TimerEvent: {}
+[16.056772] (-) TimerEvent: {}
+[16.157116] (-) TimerEvent: {}
+[16.257480] (-) TimerEvent: {}
+[16.357835] (-) TimerEvent: {}
+[16.458193] (-) TimerEvent: {}
+[16.558557] (-) TimerEvent: {}
+[16.658905] (-) TimerEvent: {}
+[16.759270] (-) TimerEvent: {}
+[16.859625] (-) TimerEvent: {}
+[16.959986] (-) TimerEvent: {}
+[17.060361] (-) TimerEvent: {}
+[17.160720] (-) TimerEvent: {}
+[17.261074] (-) TimerEvent: {}
+[17.361444] (-) TimerEvent: {}
+[17.461821] (-) TimerEvent: {}
+[17.562177] (-) TimerEvent: {}
+[17.662567] (-) TimerEvent: {}
+[17.762925] (-) TimerEvent: {}
+[17.863289] (-) TimerEvent: {}
+[17.963650] (-) TimerEvent: {}
+[18.064016] (-) TimerEvent: {}
+[18.164393] (-) TimerEvent: {}
+[18.264753] (-) TimerEvent: {}
+[18.365112] (-) TimerEvent: {}
+[18.465502] (-) TimerEvent: {}
+[18.566015] (-) TimerEvent: {}
+[18.666412] (-) TimerEvent: {}
+[18.766757] (-) TimerEvent: {}
+[18.867107] (-) TimerEvent: {}
+[18.967504] (-) TimerEvent: {}
+[19.067868] (-) TimerEvent: {}
+[19.168267] (-) TimerEvent: {}
+[19.268625] (-) TimerEvent: {}
+[19.369003] (-) TimerEvent: {}
+[19.469386] (-) TimerEvent: {}
+[19.569741] (-) TimerEvent: {}
+[19.670138] (-) TimerEvent: {}
+[19.770654] (-) TimerEvent: {}
+[19.871012] (-) TimerEvent: {}
+[19.971390] (-) TimerEvent: {}
+[20.071766] (-) TimerEvent: {}
+[20.172126] (-) TimerEvent: {}
+[20.272513] (-) TimerEvent: {}
+[20.372898] (-) TimerEvent: {}
+[20.473240] (-) TimerEvent: {}
+[20.573584] (-) TimerEvent: {}
+[20.673923] (-) TimerEvent: {}
+[20.774277] (-) TimerEvent: {}
+[20.874610] (-) TimerEvent: {}
+[20.974960] (-) TimerEvent: {}
+[21.075330] (-) TimerEvent: {}
+[21.175675] (-) TimerEvent: {}
+[21.276051] (-) TimerEvent: {}
+[21.376467] (-) TimerEvent: {}
+[21.476838] (-) TimerEvent: {}
+[21.577253] (-) TimerEvent: {}
+[21.677646] (-) TimerEvent: {}
+[21.778010] (-) TimerEvent: {}
+[21.878408] (-) TimerEvent: {}
+[21.978784] (-) TimerEvent: {}
+[22.079147] (-) TimerEvent: {}
+[22.179563] (-) TimerEvent: {}
+[22.279960] (-) TimerEvent: {}
+[22.281449] (quang_pkg) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/landing.dir/build.make:76: CMakeFiles/landing.dir/src/landing.cpp.o] Error 1\n'}
+[22.281861] (quang_pkg) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/landing.dir/all] Error 2\n'}
+[22.282233] (quang_pkg) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[22.285781] (quang_pkg) CommandEnded: {'returncode': 2}
+[22.310675] (quang_pkg) JobEnded: {'identifier': 'quang_pkg', 'rc': 2}
+[22.321571] (-) EventReactorShutdown: {}

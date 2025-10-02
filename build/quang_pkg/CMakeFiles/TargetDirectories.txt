@@ -1,0 +1,12 @@
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/uninstall.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/quang_pkg_uninstall.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/landing.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/ament_cmake_python_copy_quang_pkg.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/ament_cmake_python_build_quang_pkg_egg.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/test.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/edit_cache.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/rebuild_cache.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/list_install_components.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/install.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/install/local.dir
+/home/pi/quad_ws/build/quang_pkg/CMakeFiles/install/strip.dir

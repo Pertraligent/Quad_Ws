@@ -1,0 +1,2 @@
+[console_scripts]
+keyboard_input_node = keyboard_input_package.keyboard_input_node:main

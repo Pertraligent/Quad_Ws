@@ -1,0 +1,29 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/landing.dir/src/landing.cpp.o[0m
+[ 50%] Built target ament_cmake_python_copy_quang_pkg
+running egg_info
+writing quang_pkg.egg-info/PKG-INFO
+writing dependency_links to quang_pkg.egg-info/dependency_links.txt
+writing top-level names to quang_pkg.egg-info/top_level.txt
+reading manifest file 'quang_pkg.egg-info/SOURCES.txt'
+writing manifest file 'quang_pkg.egg-info/SOURCES.txt'
+[ 50%] Built target ament_cmake_python_build_quang_pkg_egg
+[01m[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:80:1:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kfloat[m[K’
+   80 | [01;31m[Kfloat[m[K lamda_z = 2.0, k_z = 3.0;
+      | [01;31m[K^~~~~[m[K
+[01m[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:[m[K In constructor ‘[01m[KOffboardControl::[01;32m[KOffboardControl[m[K()[m[K’:
+[01m[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:178:76:[m[K [01;31m[Kerror: [m[Kfound ‘[01m[K:[m[K’ in nested-name-specifier, expected ‘[01m[K::[m[K’
+  178 |         battery_status_subcriber_ = this->create_subscription<px4_msgs::msg[01;31m[K:[m[KBatteryStatus>(
+      |                                                                            [01;31m[K^[m[K
+      |                                                                            [32m[K::[m[K
+[01m[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:[m[K In member function ‘[01m[Kvoid OffboardControl::[01;32m[Ksmc_z[m[K(float)[m[K’:
+[01m[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:300:25:[m[K [01;31m[Kerror: [m[K‘[01m[Klamda_z[m[K’ was not declared in this scope; did you mean ‘[01m[Klamda_z2[m[K’?
+  300 |         s_z = e_z_dot + [01;31m[Klamda_z[m[K * e_z;
+      |                         [01;31m[K^~~~~~~[m[K
+      |                         [32m[Klamda_z2[m[K
+[01m[K/home/pi/quad_ws/src/quang_pkg/src/landing.cpp:302:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kk_z[m[K’ was not declared in this scope; did you mean ‘[01m[Ks_z[m[K’?
+  302 |         float u1 = (g - zd_2dot - lamda_z * e_z_dot - [01;31m[Kk_z[m[K * sat(s_z)) * m / (cos(roll) * cos(pitch));
+      |                                                       [01;31m[K^~~[m[K
+      |                                                       [32m[Ks_z[m[K
+gmake[2]: *** [CMakeFiles/landing.dir/build.make:76: CMakeFiles/landing.dir/src/landing.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/landing.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
